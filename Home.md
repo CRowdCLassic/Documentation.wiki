@@ -1,1 +1,1 @@
-# CRowd CLassic Whitepaper (WIP)
+# CRowdCLassic Whitepaper (WIP)

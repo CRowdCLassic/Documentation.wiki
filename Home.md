@@ -1,1 +1,1 @@
-Welcome to the CRowd CLassic Whitepaper!
+# CRowd CLassic Whitepaper
